@@ -131,6 +131,7 @@ protected:
 public:
     RK_TPLG rkTPLG;
     BOOLEAN isJack;
+    BOOLEAN isSpdif;            // MMIO window is a Rockchip SPDIF TX block (e.g. SPDIF2 -> DP0)
     BOOLEAN hasHdmiPort;        // rkTPLG.hdmi_port was supplied by the bus driver
     ULONG hdmiAudioPort;
 
